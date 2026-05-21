@@ -199,6 +199,7 @@ section {
 /* Memories Section */
 .memories-section {
     padding-top: 0; /* Pulls polaroids up closer to the arrow */
+    padding-bottom: 30px; /* Reduces space below the photo */
 }
 
 .photo-grid {
@@ -260,7 +261,7 @@ section {
 .message-section {
     display: flex;
     justify-content: center;
-    padding: 150px 20px;
+    padding: 30px 20px 150px 20px; /* Top padding reduced from 150px to 30px */
 }
 
 .premium-glass-card {
@@ -364,6 +365,11 @@ section {
 /* Final Farewell */
 .farewell-section {
     text-align: center;
+    padding-top: 0px; /* Pull text up tightly towards the illustration */
+}
+
+.farewell-section.min-vh-100 {
+    min-height: 40vh; /* Drastically reduces the empty height */
 }
 
 .farewell-content h2 {
