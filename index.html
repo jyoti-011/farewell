@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farewell & Best Wishes</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <!-- Icons -->
+    <script src="https://unpkg.com/phosphor-icons"></script>
+</head>
+<body>
+    <!-- Premium Loader -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="elegant-spinner"></div>
+            <p>Unfolding Memories...</p>
+        </div>
+    </div>
+
+
+
+    <!-- Ethereal Background Orbs -->
+    <div class="bg-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+    
+    <!-- Floating Particles -->
+    <div id="particles"></div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content reveal-stagger">
+                <p class="subtitle fade-up">TO A BEAUTIFUL SOUL, CHAITALI</p>
+                <h1 class="title fade-up">A Journey <br> <em>Beautifully Lived</em></h1>
+                <p class="description fade-up">Some chapters end so that better ones can begin. But the memories we've made will stay forever.</p>
+                <div class="scroll-arrow fade-up">
+                    <i class="ph-caret-down-light"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- Polaroids / Memories Section (Visuals) -->
+        <section class="memories-section">
+            <div class="photo-grid reveal-stagger">
+                <div class="photo-frame landscape-frame fade-up" style="transform: rotate(1deg);">
+                    <div class="photo-img-container">
+                        <!-- Points to the photo you just attached -->
+                        <img src="team-photo.jpg" alt="Team Photo" class="real-photo">
+                    </div>
+                    <p class="caption">Unforgettable moments with the best team.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Heartfelt Message -->
+        <section class="message-section">
+            <div class="premium-glass-card reveal">
+                <i class="ph-quotes-light quote-icon"></i>
+                <div class="message-content">
+                    <p>
+                        Dear Chaitali, thank you for the laughter, the incredible teamwork, and the bright energy you brought into the room every single day. 
+                    </p>
+                    <p>
+                        Some people make the workplace feel less like work and more like home, and you were one of them. We will miss your presence deeply, but we are immensely proud of what lies ahead of you.
+                    </p>
+                    <p class="highlight-text">
+                        May your next adventure be as wonderful and radiant as you are.
+                    </p>
+                </div>
+                <div class="signature">
+                    <span class="line"></span>
+                    <p>WITH WARM WISHES, <br><em>Your Colleagues</em></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Illustration Section -->
+        <section class="illustration-section fade-up">
+            <img src="illustration.jpg" alt="Team Farewell" class="bg-illustration">
+        </section>
+
+        <!-- Final Farewell Section -->
+        <section class="farewell-section min-vh-100">
+            <div class="farewell-content reveal">
+                <h2>You will always be <br><em>cherished.</em></h2>
+                <button class="gold-button" onclick="triggerMoreConfetti()">
+                    <span>Best Wishes ✨</span>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
